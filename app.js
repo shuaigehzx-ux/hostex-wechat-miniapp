@@ -1,36 +1,11 @@
-const express = require('express');
-const orderRoutes = require('./routes/orderRoutes');
+function onLaunch() {}
 
-const app = express();
+function onShow() {}
 
-app.use(express.json({ limit: '1mb' }));
-app.use(express.urlencoded({ extended: true }));
+const globalData = {};
 
-app.get('/', (req, res) => {
-  res.send('Hostex Miniapp Backend is running');
+App({
+  onLaunch,
+  onShow,
+  globalData
 });
-
-app.get('/health', (req, res) => {
-  res.json({ ok: true, service: 'hostex-miniapp-backend' });
-});
-
-app.use('/api/orders', orderRoutes);
-
-app.use((req, res) => {
-  res.status(404).json({ error: 'Not Found' });
-});
-
-app.use((err, req, res, next) => {
-  const status = err.statusCode || err.status || 500;
-  const payload = {
-    error: err.publicMessage || err.message || 'Internal Server Error'
-  };
-
-  if (process.env.NODE_ENV !== 'production' && err.details) {
-    payload.details = err.details;
-  }
-
-  res.status(status).json(payload);
-});
-
-module.exports = app;

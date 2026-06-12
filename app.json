@@ -1,0 +1,7 @@
+{
+  "pages": [
+    "pages/order/list",
+    "pages/detail/detail"
+  ],
+  "window": {}
+}
