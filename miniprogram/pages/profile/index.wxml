@@ -1,0 +1,7 @@
+<view class="page">
+  <view class="section-title">个人中心</view>
+  <view class="card">
+    <view>微信用户</view>
+    <view class="muted">登录、手机号和常用入住人信息等待接入。</view>
+  </view>
+</view>

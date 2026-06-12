@@ -1,0 +1,8 @@
+<view class="page">
+  <view class="section-title">房源详情</view>
+  <view class="card">
+    <view>{{houseId}}</view>
+    <view class="muted">房型、价格、库存和入住规则等待接口接入。</view>
+  </view>
+  <button class="primary-button" bindtap="goConfirm">预订</button>
+</view>

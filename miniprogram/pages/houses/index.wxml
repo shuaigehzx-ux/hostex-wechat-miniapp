@@ -1,0 +1,9 @@
+<view class="page">
+  <view class="section-title">房源列表</view>
+  <view class="list">
+    <view class="card" wx:for="{{houses}}" wx:key="id" bindtap="goDetail" data-id="{{item.id}}">
+      <view>{{item.name}}</view>
+      <view class="muted">{{item.address}}</view>
+    </view>
+  </view>
+</view>

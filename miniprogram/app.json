@@ -1,0 +1,41 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/houses/index",
+    "pages/house-detail/index",
+    "pages/order-confirm/index",
+    "pages/my-orders/index",
+    "pages/profile/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "Hostex 电竞民宿",
+    "navigationBarBackgroundColor": "#101820",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#f6f7f9"
+  },
+  "tabBar": {
+    "color": "#666666",
+    "selectedColor": "#0f766e",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/houses/index",
+        "text": "房源"
+      },
+      {
+        "pagePath": "pages/my-orders/index",
+        "text": "订单"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "text": "我的"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "hostex-wechat-miniapp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hostex WeChat miniapp backend and miniapp scaffold",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js && node --check app.js && node --check config/index.js && node --check config/db.js && node --check services/hostexClient.js && node --check controllers/orderController.js && node --check routes/orderRoutes.js && node --check models/orderModel.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.11.5"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

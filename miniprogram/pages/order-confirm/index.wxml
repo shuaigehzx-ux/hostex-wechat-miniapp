@@ -1,0 +1,8 @@
+<view class="page">
+  <view class="section-title">订单确认</view>
+  <view class="card">
+    <view>房源：{{houseId}}</view>
+    <view class="muted">入住人、日期、价格和支付信息等待接入。</view>
+  </view>
+  <button class="primary-button" bindtap="submitOrder">提交订单</button>
+</view>

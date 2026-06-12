@@ -1,0 +1,5 @@
+<view class="page">
+  <view class="section-title">电竞民宿预订</view>
+  <view class="muted">查看房源、确认入住信息并跟踪订单状态。</view>
+  <button class="primary-button" bindtap="goHouses">查看房源</button>
+</view>
