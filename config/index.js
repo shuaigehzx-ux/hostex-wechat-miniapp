@@ -8,7 +8,7 @@ function required(name) {
   return value;
 }
 
-const hostexBaseUrl = process.env.HOSTEX_API_BASE_URL || 'https://api.myhostex.com';
+const hostexBaseUrl = process.env.HOSTEX_API_BASE_URL || '';
 
 module.exports = {
   port: Number(process.env.PORT || 3000),
@@ -20,8 +20,8 @@ module.exports = {
   mysql: {
     host: process.env.MYSQL_HOST || '127.0.0.1',
     port: Number(process.env.MYSQL_PORT || 3306),
-    database: process.env.MYSQL_DATABASE || 'hostex_booking',
-    user: process.env.MYSQL_USER || 'hostex_user',
+    database: process.env.MYSQL_DATABASE || '',
+    user: process.env.MYSQL_USER || '',
     password: process.env.MYSQL_PASSWORD || '',
     connectionLimit: Number(process.env.MYSQL_CONNECTION_LIMIT || 10)
   }
