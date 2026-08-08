@@ -67,3 +67,21 @@ CREATE TABLE IF NOT EXISTS payments (
   KEY idx_payments_provider_trade_no (provider_trade_no),
   CONSTRAINT fk_payments_order_id FOREIGN KEY (order_id) REFERENCES orders (id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS webhook_events (
+  id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+  provider VARCHAR(64) NOT NULL,
+  event_type VARCHAR(128) NOT NULL DEFAULT 'unknown',
+  external_id VARCHAR(128) NULL,
+  headers JSON NULL,
+  payload JSON NOT NULL,
+  received_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  processed_at DATETIME NULL,
+  status VARCHAR(32) NOT NULL DEFAULT 'received',
+  error_message TEXT NULL,
+  PRIMARY KEY (id),
+  KEY idx_webhook_events_provider (provider),
+  KEY idx_webhook_events_event_type (event_type),
+  KEY idx_webhook_events_external_id (external_id),
+  KEY idx_webhook_events_received_at (received_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

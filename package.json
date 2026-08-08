@@ -7,7 +7,7 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js",
-    "check": "node --check server.js && node --check app.js && node --check config/index.js && node --check config/db.js && node --check services/hostexClient.js && node --check controllers/orderController.js && node --check routes/orderRoutes.js && node --check models/orderModel.js"
+    "check": "node --check server.js && node --check app.js && node --check config/index.js && node --check config/db.js && node --check services/hostexClient.js && node --check controllers/orderController.js && node --check controllers/hostexWebhookController.js && node --check routes/orderRoutes.js && node --check routes/hostexWebhookRoutes.js && node --check models/orderModel.js && node --check models/webhookEventModel.js"
   },
   "dependencies": {
     "dotenv": "^16.4.7",

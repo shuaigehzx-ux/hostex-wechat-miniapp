@@ -1,4 +1,5 @@
 const express = require('express');
+const hostexWebhookRoutes = require('./routes/hostexWebhookRoutes');
 const orderRoutes = require('./routes/orderRoutes');
 
 const app = express();
@@ -15,6 +16,7 @@ app.get('/health', (req, res) => {
 });
 
 app.use('/api/orders', orderRoutes);
+app.use('/api/hostex', hostexWebhookRoutes);
 
 app.use((req, res) => {
   res.status(404).json({ error: 'Not Found' });
